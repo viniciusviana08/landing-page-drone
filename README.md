@@ -1,38 +1,59 @@
-# Landing Page Drone
+# AGROVANT Landing Page
 
-Este projeto é uma Landing Page desenvolvida com HTML e CSS puro, destinada a apresentar um produto ou serviço relacionado a drones.
+Landing page moderna, responsiva e acessível para apresentação do drone inteligente AGROVANT, voltado para o agronegócio sustentável.
 
-## Estrutura do Projeto
+## 📸 Demonstração
 
-O projeto possui os seguintes arquivos:
+Acesse a página inicial e veja:
+- Hero com chamada de ação
+- Seção de vantagens e benefícios
+- Vídeos demonstrativos
+- Depoimento de cliente
+- Formulário de agendamento de demonstração
+- Footer com links e redes sociais
 
-- **index.html**: Este arquivo é a estrutura principal da Landing Page. Ele contém a marcação HTML que organiza o conteúdo da página, incluindo cabeçalho, corpo e rodapé.
+## 🚀 Tecnologias Utilizadas
 
-- **css/style.css**: Este arquivo contém o estilo da Landing Page. Ele define as regras de estilo, como cores, fontes e layout, utilizando CSS puro.
+- **HTML5**
+- **CSS3** (moderno, responsivo e com foco em acessibilidade)
+- **Google Fonts** (Montserrat, Inter)
 
-- **img/Imagem 1.png**: Esta imagem será utilizada na Landing Page, possivelmente como um destaque ou banner.
+## 📁 Estrutura de Pastas
 
-- **img/Imagem 2.png**: Esta imagem pode ser utilizada para ilustrar algum aspecto do produto ou serviço oferecido.
+```
+landing-page-drone/
+│
+├── css/
+│   └── style.css
+├── img/
+│   ├── Imagem 1.png
+│   ├── Imagem 3.jpg
+│   ├── Imagem 4.jpg
+│   ├── Imagem_1.png
+│   ├── Vídeo 1.webm
+│   └── Vídeo 2.webm
+└── index.html
+```
 
-- **img/Imagem 3.jpg**: Outra imagem que pode ser utilizada para complementar o conteúdo visual da página.
+## ⚙️ Como usar
 
-- **img/Imagem 4.jpg**: Esta imagem pode ser usada para mostrar mais detalhes ou características do produto.
+1. Clone ou baixe este repositório.
+2. Abra o arquivo `index.html` em seu navegador.
+3. Certifique-se de que as imagens e vídeos estejam na pasta `img/` conforme a estrutura acima.
 
-- **img/Vídeo 1.webm**: Este vídeo pode ser incorporado na página para fornecer uma demonstração ou apresentação do produto.
+## ✨ Personalização
 
-- **img/Vídeo 2.webm**: Outro vídeo que pode ser utilizado para enriquecer o conteúdo da Landing Page.
+- Altere textos, imagens e vídeos conforme sua necessidade.
+- As cores e fontes podem ser facilmente ajustadas no arquivo `css/style.css` na seção `:root`.
 
-## Como Configurar e Visualizar
+## 📱 Responsividade
 
-1. Clone ou baixe o repositório para sua máquina local.
-2. Navegue até a pasta do projeto.
-3. Abra o arquivo `index.html` em um navegador da web para visualizar a Landing Page.
+O layout se adapta a dispositivos móveis, tablets e desktops, garantindo ótima experiência em qualquer tela.
 
-## Tecnologias Utilizadas
+## 🛡️ Licença
 
-- HTML
-- CSS
+Este projeto é livre para uso e customização.
 
-## Contribuições
+---
 
-Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
+Desenvolvido para apresentar o potencial do drone
